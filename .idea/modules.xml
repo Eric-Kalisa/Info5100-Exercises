@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Exercise 0/Exercise/Exercise.iml" filepath="$PROJECT_DIR$/Exercise 0/Exercise/Exercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 0/Exercise 0.iml" filepath="$PROJECT_DIR$/Exercise 0/Exercise 0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 1/Exercise 1.iml" filepath="$PROJECT_DIR$/Exercise 1/Exercise 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 2/Exercise 2.iml" filepath="$PROJECT_DIR$/Exercise 2/Exercise 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 3b_ Serialized Exercise 2/Exercise 3b_ Serialized Exercise 2.iml" filepath="$PROJECT_DIR$/Exercise 3b_ Serialized Exercise 2/Exercise 3b_ Serialized Exercise 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 5 Design Patterns/Exercise 5 Design Patterns.iml" filepath="$PROJECT_DIR$/Exercise 5 Design Patterns/Exercise 5 Design Patterns.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 6_ Encryption and Decryption/Exercise 6_ Encryption and Decryption.iml" filepath="$PROJECT_DIR$/Exercise 6_ Encryption and Decryption/Exercise 6_ Encryption and Decryption.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 8_JSON_XML_Parsing/Exercise 8_JSON_XML_Parsing.iml" filepath="$PROJECT_DIR$/Exercise 8_JSON_XML_Parsing/Exercise 8_JSON_XML_Parsing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise 9_ JavaFXcalculator/Exercise 9_ JavaFXcalculator.iml" filepath="$PROJECT_DIR$/Exercise 9_ JavaFXcalculator/Exercise 9_ JavaFXcalculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercise-4 Regular Expressions/Exercise-4 Regular Expressions.iml" filepath="$PROJECT_DIR$/Exercise-4 Regular Expressions/Exercise-4 Regular Expressions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Week 1.iml" filepath="$PROJECT_DIR$/.idea/Week 1.iml" />
+    </modules>
+  </component>
+</project>

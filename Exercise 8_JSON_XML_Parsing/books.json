@@ -1,0 +1,31 @@
+{"BookShelf": {"Book": [
+  {
+    "numberOfPages": 464,
+    "publishedYear": 2008,
+    "title": "Clean Code",
+    "authors": ["Robert C. Martin"]
+  },
+  {
+    "numberOfPages": 416,
+    "publishedYear": 2018,
+    "title": "Effective Java",
+    "authors": ["Joshua Bloch"]
+  },
+  {
+    "numberOfPages": 395,
+    "publishedYear": 1994,
+    "title": "Design Patterns",
+    "authors": [
+      "Erich Gamma",
+      "Richard Helm",
+      "Ralph Johnson",
+      "John Vlissides"
+    ]
+  },
+  {
+    "numberOfPages": 500,
+    "publishedYear": 2025,
+    "title": "Machine Learning Guide",
+    "authors": ["Andrew Ng"]
+  }
+]}}
